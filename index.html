@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -1547,9 +1547,9 @@ function setMeta(selector, value) {
   if (el) el.setAttribute('content', value);
 }
 
-var lang = 'zh';
-try { lang = localStorage.getItem('portfolio-lang') || 'zh'; } catch (e) {}
-if (lang !== 'zh' && lang !== 'en') lang = 'zh';
+var lang = 'en';
+try { lang = localStorage.getItem('portfolio-lang') || 'en'; } catch (e) {}
+if (lang !== 'zh' && lang !== 'en') lang = 'en';
 
 function applyLang() {
   var meta = SEO_META[lang];
