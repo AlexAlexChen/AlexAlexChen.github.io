@@ -725,6 +725,23 @@ footer .fine{
   footer .fine{color:#555!important;border-color:#ddd!important}
 }
 </style>
+<style>
+/* Project detail pages + view-project links */
+.proj-title-link{color:inherit;text-decoration:none}
+.proj-title-link:hover{color:var(--accent,#2e8a80);text-decoration:underline;text-underline-offset:4px}
+.view-project{margin:18px 0 0}
+.view-project a{display:inline-block;font-weight:600;color:var(--accent,#2e8a80);text-decoration:none;border:1px solid currentColor;border-radius:999px;padding:7px 16px}
+.view-project a:hover{text-decoration:underline;text-underline-offset:3px}
+.detail-main{padding-top:110px;padding-bottom:10px}
+.demo-video{margin:34px 0}
+.demo-video h3{margin:0 0 14px}
+.demo-placeholder{aspect-ratio:16/9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;border:1.5px dashed var(--border,#c9c4b8);border-radius:16px;background:var(--paper-tint,#f1efe9);color:var(--muted,#666);text-align:center;padding:24px}
+.demo-placeholder .play{font-size:34px;line-height:1}
+.prev-next{display:flex;justify-content:space-between;gap:16px;margin:34px 0 10px;flex-wrap:wrap}
+.prev-next a{font-weight:600;color:var(--accent,#2e8a80);text-decoration:none}
+.prev-next a:hover{text-decoration:underline;text-underline-offset:3px}
+.prev-next .spacer{flex:1}
+</style>
 </head>
 <body id="top">
 <a class="skip-link" href="#main" data-zh="跳到正文" data-en="Skip to main content">跳到正文</a>
@@ -855,7 +872,7 @@ footer .fine{
       <span class="scope-pill" data-zh="生产 + 压测" data-en="Production + Load Test">生产 + 压测</span>
       <span class="date">2024.06 – 2025.08</span>
     </div>
-    <h3>Icarus Alpha — Multi-Agent AI Platform</h3>
+    <h3><a class="proj-title-link" href="projects/icarus.html">Icarus Alpha — Multi-Agent AI Platform</a></h3>
     <p class="role" data-zh="Software Engineer Intern · 游戏工作室玩家侧对话平台" data-en="Software Engineer Intern · Player-facing conversational platform for a game studio">Software Engineer Intern · 游戏工作室玩家侧对话平台</p>
     <p class="biz" data-zh="业务问题：玩家与 AI 角色对话是沉浸式体验——回复慢就出戏，答错世界观就显得假，记不住上下文对话就推进不下去；同时每次对话的 token 与推理成本决定产品毛利。目标是快、准、记得住、单位成本可控的生产系统，而不是 demo。" data-en="The problem: player–AI-character dialogue is an immersive experience — slow replies break immersion, wrong lore feels fake, forgotten context stalls the conversation; meanwhile per-conversation token and inference cost decides the margin. The goal was a production system that is fast, accurate, memory-aware, and cost-controlled — not a demo.">业务问题：玩家与 AI 角色对话是沉浸式体验——回复慢就出戏，答错世界观就显得假，记不住上下文对话就推进不下去；同时每次对话的 token 与推理成本决定产品毛利。目标是快、准、记得住、单位成本可控的生产系统，而不是 demo。</p>
 
@@ -946,6 +963,7 @@ footer .fine{
     </div>
 
     <div class="tags"><span class="tag">LangGraph</span><span class="tag">LangChain</span><span class="tag">CrewAI</span><span class="tag">GraphRAG</span><span class="tag">Chroma</span><span class="tag">Redis</span><span class="tag">ONNX</span><span class="tag">FastAPI</span><span class="tag">SocketIO</span><span class="tag">Docker / AKS</span><span class="tag">GPT-4o · Qwen2</span></div>
+    <p class="view-project"><a href="projects/icarus.html"><span data-zh="查看项目 →" data-en="View project →">查看项目 →</span></a></p>
   </article>
 
   <!-- 02 Coupon -->
@@ -954,7 +972,7 @@ footer .fine{
       <span class="proj-idx">PROJECT 02</span>
       <span class="scope-pill design" data-zh="高并发 · 事件驱动" data-en="High Concurrency · Event-Driven">高并发 · 事件驱动</span>
     </div>
-    <h3>Coupon Management System</h3>
+    <h3><a class="proj-title-link" href="projects/coupon.html">Coupon Management System</a></h3>
     <p class="role" data-zh="独立完成 · 事件驱动优惠券微服务" data-en="Built solo · Event-driven coupon microservices">独立完成 · 事件驱动优惠券微服务</p>
     <p class="biz" data-zh="业务问题：商家怕超发与预算失控，用户怕秒杀卡死、抢到用不了，平台怕重复领取/核销引发资损——错误不可逆。核心约束：高并发下不超发、不重复、响应快。" data-en="The problem: merchants fear overselling and budget blowouts, users fear flash-sale freezes and unusable coupons, platforms fear duplicate claims/redemptions — errors are irreversible. Core constraint: under high concurrency, never oversell, never double-spend, stay fast.">业务问题：商家怕超发与预算失控，用户怕秒杀卡死、抢到用不了，平台怕重复领取/核销引发资损——错误不可逆。核心约束：高并发下不超发、不重复、响应快。</p>
 
@@ -1044,6 +1062,7 @@ footer .fine{
     </p>
 
     <div class="tags"><span class="tag">Spring Boot</span><span class="tag">Spring Cloud</span><span class="tag">Kafka Streams</span><span class="tag">Avro</span><span class="tag">Redis</span><span class="tag">HBase</span><span class="tag">SQL</span><span class="tag">Java</span></div>
+    <p class="view-project"><a href="projects/coupon.html"><span data-zh="查看项目 →" data-en="View project →">查看项目 →</span></a></p>
   </article>
 
   <!-- 03 DistributedKV -->
@@ -1053,7 +1072,7 @@ footer .fine{
       <span class="scope-pill" data-zh="科研系统 · 分片与客户端" data-en="Research System · Sharding &amp; Clients">科研系统 · 分片与客户端</span>
       <span class="date">2024.03 – 2025.06</span>
     </div>
-    <h3>Distributed Key-Value Store</h3>
+    <h3><a class="proj-title-link" href="projects/distributed-kv.html">Distributed Key-Value Store</a></h3>
     <p class="role" data-zh="UC Davis Research Assistant · 导师 Prof. Matthew Butner" data-en="UC Davis Research Assistant · Advisor: Prof. Matthew Butner">UC Davis Research Assistant · 导师 Prof. Matthew Butner</p>
     <p class="biz" data-zh="业务问题：KV 存储是数据库、缓存、配置中心的地基。单机存不下、扛不住、挂了就没数据；分布式化要同时解决分片、复制、一致性——三者互相拉扯，复制越多延迟越高，分片越多迁移越复杂，一致性越强读越要小心。" data-en="The problem: KV stores underpin databases, caches, and config services. A single node can't hold the data, take the load, or survive failure; going distributed means solving sharding, replication, and consistency at once — and they pull against each other.">业务问题：KV 存储是数据库、缓存、配置中心的地基。单机存不下、扛不住、挂了就没数据；分布式化要同时解决分片、复制、一致性——三者互相拉扯，复制越多延迟越高，分片越多迁移越复杂，一致性越强读越要小心。</p>
 
@@ -1153,6 +1172,7 @@ footer .fine{
     </div>
 
     <div class="tags"><span class="tag">Java</span><span class="tag">Multi-Raft</span><span class="tag">Consistent Hashing</span><span class="tag">RocksDB</span><span class="tag">MVCC</span><span class="tag">Python / Go clients</span></div>
+    <p class="view-project"><a href="projects/distributed-kv.html"><span data-zh="查看项目 →" data-en="View project →">查看项目 →</span></a></p>
   </article>
 
   <!-- 04 Slugger -->
@@ -1162,7 +1182,7 @@ footer .fine{
       <span class="scope-pill" data-zh="真实用户 · 全栈交付" data-en="Real Users · Full-Stack">真实用户 · 全栈交付</span>
       <span class="date" data-zh="2025.08 – 至今" data-en="Aug 2025 – Present">2025.08 – 至今</span>
     </div>
-    <h3>Slugger — <span data-zh="棒球数据分析平台" data-en="Baseball Analytics Platform">棒球数据分析平台</span></h3>
+    <h3><a class="proj-title-link" href="projects/slugger.html">Slugger — <span data-zh="棒球数据分析平台" data-en="Baseball Analytics Platform">棒球数据分析平台</span></a></h3>
     <p class="role" data-zh="JHU Sports Analytics Research Group · 全栈开发" data-en="JHU Sports Analytics Research Group · Full-stack">JHU Sports Analytics Research Group · 全栈开发</p>
     <p class="biz" data-zh="业务问题：大西洋联盟（Atlantic League）球队与分析人员需要及时、结构化的比赛与球员数据做决策，数据价值随时间衰减；原始数据来源分散、格式不一，人工整理慢且易错，不同角色的数据可见范围还要管住。" data-en="The problem: Atlantic League teams and analysts need timely, structured game and player data — its value decays fast. Raw feeds are scattered and inconsistent, manual wrangling is slow and error-prone, and data visibility differs by role.">业务问题：大西洋联盟（Atlantic League）球队与分析人员需要及时、结构化的比赛与球员数据做决策，数据价值随时间衰减；原始数据来源分散、格式不一，人工整理慢且易错，不同角色的数据可见范围还要管住。</p>
 
@@ -1250,6 +1270,7 @@ footer .fine{
     </div>
 
     <div class="tags"><span class="tag">Next.js</span><span class="tag">React</span><span class="tag">Node / Express / TS</span><span class="tag">AWS Lambda</span><span class="tag">EventBridge</span><span class="tag">DynamoDB</span><span class="tag">Cognito</span><span class="tag">Render CI/CD</span></div>
+    <p class="view-project"><a href="projects/slugger.html"><span data-zh="查看项目 →" data-en="View project →">查看项目 →</span></a></p>
   </article>
 
   <!-- 05 ResCash -->
@@ -1259,7 +1280,7 @@ footer .fine{
       <span class="scope-pill neutral" data-zh="团队项目 · 应用层" data-en="Team Project · App Layer">团队项目 · 应用层</span>
       <span class="date">2024.09 – 2025.06</span>
     </div>
-    <h3>ResCash — Secure Accounting System</h3>
+    <h3><a class="proj-title-link" href="projects/rescash.html">ResCash — Secure Accounting System</a></h3>
     <p class="role" data-zh="UC Davis Research Assistant · 团队项目，我负责应用层" data-en="UC Davis Research Assistant · Team project; I owned the application layer">UC Davis Research Assistant · 团队项目，我负责应用层</p>
     <p class="biz" data-zh="业务问题：记账系统的核心诉求是可信——账目能被悄悄修改，系统价值归零；追溯不到谁改了什么，审计无从谈起。中心化数据库的可信靠制度自觉，ResCash 用分布式复制把可信变成系统保证，同时保持普通 Web 应用形态。" data-en="The problem: accounting lives or dies on trust — if records can be quietly altered, the system is worthless; if changes can't be traced, audit is impossible. Centralized databases rely on institutional trust; ResCash uses distributed replication to make trust a system guarantee, in a normal web-app form.">业务问题：记账系统的核心诉求是可信——账目能被悄悄修改，系统价值归零；追溯不到谁改了什么，审计无从谈起。中心化数据库的可信靠制度自觉，ResCash 用分布式复制把可信变成系统保证，同时保持普通 Web 应用形态。</p>
 
@@ -1348,6 +1369,7 @@ footer .fine{
     </p>
 
     <div class="tags"><span class="tag">ResilientDB</span><span class="tag">Node.js</span><span class="tag">React</span><span class="tag">MongoDB</span><span class="tag">SQL Audit Log</span><span class="tag">ResVault</span><span class="tag">pytest</span></div>
+    <p class="view-project"><a href="projects/rescash.html"><span data-zh="查看项目 →" data-en="View project →">查看项目 →</span></a></p>
   </article>
 </section>
 
